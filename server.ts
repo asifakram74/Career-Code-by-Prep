@@ -1,3 +1,5 @@
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
 import http from 'http';
 import path from 'path';
 import express, { Request, Response } from 'express';

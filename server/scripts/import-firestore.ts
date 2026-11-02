@@ -18,6 +18,8 @@
 //
 // Refuses to run when the database already has users, unless --force (which
 // deletes ALL existing rows first). --dry-run fetches and reports without writing.
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
 import crypto from 'crypto';
 import fs from 'fs';
 import { sql } from 'drizzle-orm';

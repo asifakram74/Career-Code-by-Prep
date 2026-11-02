@@ -3,6 +3,8 @@
 // Not needed after `npm run import-firestore`, which brings the real data.
 //
 //   npm run seed
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
 import { inArray, sql } from 'drizzle-orm';
 import { db, t, closeDb } from '../db';
 import { newId } from '../http';

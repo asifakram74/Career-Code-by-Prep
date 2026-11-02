@@ -5,6 +5,8 @@
 //
 // The password is read from the ADMIN_PASSWORD environment variable, or a random
 // one is generated and printed once. The account must change it on first sign-in.
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
 import crypto from 'crypto';
 import { sql } from 'drizzle-orm';
 import { db, t, closeDb } from '../db';
